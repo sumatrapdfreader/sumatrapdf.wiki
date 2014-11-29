@@ -8,4 +8,4 @@ To help us translate Sumatra:
  * pick a language you know
  * add new translations or improve existing translations
 
-To get notified about new strings that need to be translated you can subscribe to an rss feed for your language in an RSS reader of your choice (e.g. http://www.apptranslator.org/rss?app=SumatraPDF&lang=de is an rss feed for changes in German language)
+To get notified about new strings that need to be translated you can subscribe to an rss feed for your language in an RSS reader of your choice (e.g. http://www.apptranslator.org/rss?app=SumatraPDF&lang=de is rss feed for changes in German language)
