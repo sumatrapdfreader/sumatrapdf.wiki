@@ -1,4 +1,4 @@
-SumatraPDF is an open-source, [collaborative](http://github.com/sumatrapdfreader/sumatrapdf/graphs/contributors) project. We always welcome new developers who want to join the project, contribute code and new features.
+SumatraPDF is an open-source, [collaborative](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/AUTHORS) project. We always welcome new developers who want to join the project, contribute code and new features.
 
 ## Getting the sources and compiling
 
