@@ -8,7 +8,7 @@ We try to standardize on one, latest publicly available version. Currently we're
 
 Open `vs/sumatrapdf-vc2013.sln`, compile and run.
 
-## How to join SumatraPDF project =
+## How to join SumatraPDF project
 
 We use a standard GitHub model:
 
