@@ -12,4 +12,7 @@ Have feedback or questions? Discuss SumatraPDF in [our forums](http://forums.fof
 
 You can make SumatraPDF work better in your language by [improving translations of the program](contribute translation).
 
+Documentation:
+* [command-line arguments](Command-line-arguments)
+
 ## Information for developers
