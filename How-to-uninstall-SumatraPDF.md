@@ -1,5 +1,3 @@
-Sometimes people are unclear on how to remove/uninstall Sumatra. This guide tries to explain that.
-
 ## Are you using official Sumatra build?
 
 Did you download Sumatra from [official Sumatra website](http://www.sumatrapdfreader.org/download-free-pdf-viewer.html)?
