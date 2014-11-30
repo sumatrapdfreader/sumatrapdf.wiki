@@ -12,7 +12,7 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-restrict`
   
-  Locks SumatraPDF down so that it doesn't allow access to any drives, the registry or the internet. See [http://code.google.com/p/sumatrapdf/source/browse/trunk/docs/sumatrapdfrestrict.ini /docs/sumatrapdfrestrict.ini] for a more subtle alternative.
+  Locks SumatraPDF down so that it doesn't allow access to any drives, the registry or the internet. See  [/docs/sumatrapdfrestrict.ini](http://code.google.com/p/sumatrapdf/source/browse/trunk/docs/sumatrapdfrestrict.ini) for a more subtle alternative.
 
   * `-presentation`
   
@@ -24,7 +24,7 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-invert-colors`
   
-  Swaps text and background color for most documents (used to be a shortcut for `-set-color-range #ffffff #000000` but now uses the actual values of the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#FixedPageUI_TextColor TextColor and BackgroundColor settings]).
+  Swaps text and background color for most documents (used to be a shortcut for `-set-color-range #ffffff #000000` but now uses the actual values of the [TextColor and BackgroundColor settings](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#FixedPageUI_TextColor).
 
 ### Printing options
 
@@ -40,7 +40,7 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-print-settings <settings-list>`
   
-  Used in combination with {{{-print-to}}} and {{{-print-to-default}}}. Allows to tweak some of the printing related settings without using the Print dialog. The settings-list is a comma separated list of page ranges and advanced options such as "even" or "odd"; "noscale", "shrink" and "fit"; and "compat" (for printing as image).
+  Used in combination with `-print-to` and `-print-to-default`. Allows to tweak some of the printing related settings without using the Print dialog. The settings-list is a comma separated list of page ranges and advanced options such as "even" or "odd"; "noscale", "shrink" and "fit"; and "compat" (for printing as image).
   
   E.g. `-print-settings "1-3,5,10-8,odd,fit"` prints pages 1, 3, 5, 9 (i.e. the odd pages from the ranges 1-3, 5-5 and 10-8) and scales them so that they fit into the printable area of the paper.
 
@@ -60,27 +60,27 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-forward-search <sourcepath> <line>`
   
-  Performs a forward search from a LaTeX source file to a loaded PDF document (using [http://itexmac.sourceforge.net/pdfsync.html PdfSync] or [http://itexmac.sourceforge.net/SyncTeX.html SyncTeX]). This is an alternative to the ForwardSearch DDE command.
+  Performs a forward search from a LaTeX source file to a loaded PDF document (using [PdfSync](http://itexmac.sourceforge.net/pdfsync.html) or [SyncTeX](http://itexmac.sourceforge.net/SyncTeX.html)). This is an alternative to the ForwardSearch DDE command.
   
   E.g. `-forward-search main.tex 123` highlights all text related to line 123 in main.tex.
 
   * `-reuse-instance`
   
-  Tells an already open SumatraPDF to load the indicated files. If there are several running instances, behavior is undefined. Only needed when communicating with SumatraPDF through DDE (use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#ReuseInstance ReuseInstance setting] instead otherwise).
+  Tells an already open SumatraPDF to load the indicated files. If there are several running instances, behavior is undefined. Only needed when communicating with SumatraPDF through DDE (use the [ReuseInstance setting](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#ReuseInstance) instead otherwise).
 
   * `-inverse-search <command-line>`
   
   Sets the command line to be used for performing an inverse search from a PDF document (usually back to a LaTeX source file). The inverse search command line can also be set from the Setting dialog. Use the variable %f for the current filename and %l for the current line.
   
-  [*Deprecated*]: This setting is exposed in the Options dialog after the first PDF document with corresponding .synctex or .pdfsync file has been loaded. Alternatively, use the corresponding [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#InverseSearchCmdLine  advanced setting] instead.
+  [*Deprecated*]: This setting is exposed in the Options dialog after the first PDF document with corresponding .synctex or .pdfsync file has been loaded. Alternatively, use the corresponding [advanced setting](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#InverseSearchCmdLine) instead.
 
   * `-fwdsearch-offset <offset> -fwdsearch-width <width> -fwdsearch-color <hexcolor> -fwdsearch-permanent <flag>`
   
   Allows to customize the forward search highlight. Set the offset to a positive number to change the highlight style to a rectangle at the left of the page (instead of rectangles over the whole text). The flag for `-fwdsearch-permanent` can be 0 (make the highlight fade away, default) or 1.
   
-  [*Deprecated*]: Use the corresponding [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#ForwardSearch advanced settings] instead.
+  [*Deprecated*]: Use the corresponding [advanced settings](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#ForwardSearch) instead.
 
-== Navigation options ==
+### Navigation options
 
   * `-named-dest <destination-name>`
   
@@ -130,20 +130,20 @@ All options start with a dash and have (where indicated) arguments that have to 
 
 ### Deprecated options
 
-The following options just set values in the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html settings file] and may be removed in any future version:
+The following options just set values in the [settings file](http://blog.kowalczyk.info/software/sumatrapdf/settings.html) and may be removed in any future version:
 
   * `-bg-color <hexcolor>`
   
   Changes the yellow background color to a different color. See e.g. [http://html-color-codes.info/webfarben_hexcodes/ html-color-codes.info] for a way to generate the hexcode for a color. 
   E.g. `-bg-color #999999` changes the color to gray.
   
-  [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#MainWindowBackground MainWindowBackground setting] instead.
+  [*Deprecated*]: Use the [setting](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#MainWindowBackground MainWindowBackground) instead.
 
   * `-esc-to-exit`
   
   Enables the Escape key to quit SumatraPDF.
   
-  [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#EscToExit EscToExit setting] instead.
+  [*Deprecated*]: Use the [EscToExit setting](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#EscToExit) instead.
 
   * `-set-color-range <text-hexcolor> <background-hexcolor>`
   
@@ -151,18 +151,18 @@ The following options just set values in the [http://blog.kowalczyk.info/softwar
   
   E.g. `-set-color-range #dddddd #333333` displays soft white text on a dark gray background.
   
-  [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#FixedPageUI_TextColor TextColor and BackgroundColor settings] for FixedPageUI instead.
+  [*Deprecated*]: Use the [TextColor and BackgroundColor settings](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#FixedPageUI_TextColor) for FixedPageUI instead.
 
   * `-lang <language-code>`
   
-  Sets the UI language. See [https://code.google.com/p/sumatrapdf/source/browse/trunk/scripts/trans_langs.py /scripts/trans_langs.py] for the list of available language codes.
+  Sets the UI language. See [/scripts/trans_langs.py] (https://code.google.com/p/sumatrapdf/source/browse/trunk/scripts/trans_langs.py) for the list of available language codes.
   
   E.g. `-lang de`
   
-  [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#UiLanguage UiLanguage setting] instead.
+  [*Deprecated*]: Use the [UiLanguage setting](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#UiLanguage) instead.
 
   * `-manga-mode <mode>`
   
   Enables or disables "Manga mode" for reading (mainly Japanese) comic books from right to left. Mode must be "true" or 1 for enabling and "false" or 0 for disabling this feature.
   
-  [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#ComicBookUI_CbxMangaMode CbxMangaMode setting] for ComicBookUI instead.
+  [*Deprecated*]: Use the [CbxMangaMode setting](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#ComicBookUI_CbxMangaMode)  for ComicBookUI instead.
