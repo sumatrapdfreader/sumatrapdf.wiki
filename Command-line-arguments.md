@@ -1,4 +1,4 @@
-## Command Line Overview =
+## Command Line Overview
 
 The general format of the command line for SumatraPDF is `SumatraPDF.exe [Options ...] [Filepath ...]`
 
@@ -134,7 +134,7 @@ The following options just set values in the [settings file](http://blog.kowalcz
 
   * `-bg-color <hexcolor>`
   
-  Changes the yellow background color to a different color. See e.g. [http://html-color-codes.info/webfarben_hexcodes/ html-color-codes.info] for a way to generate the hexcode for a color. 
+  Changes the yellow background color to a different color. See e.g. [html-color-codes.info](http://html-color-codes.info/webfarben_hexcodes/) for a way to generate the hexcode for a color. 
   E.g. `-bg-color #999999` changes the color to gray.
   
   [*Deprecated*]: Use the [setting](http://blog.kowalczyk.info/software/sumatrapdf/settings.html#MainWindowBackground MainWindowBackground) instead.
