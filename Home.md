@@ -14,5 +14,18 @@ You can make SumatraPDF work better in your language by [improving translations 
 
 Documentation:
 * [command-line arguments](Command-line-arguments)
+* [DDE commands](https://code.google.com/p/sumatrapdf/wiki/DDEcommands)
+* [how to configure Sumatra for restircted use](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini)
+* [how to uninstall Sumatra](How-to-uninstall-SumatraPDF)
+* [configure Sumatra for writing LaTex](http://tex.stackexchange.com/questions/116981/how-to-configure-texniccenter-2-0-with-sumatra-2013-2014-version), with TeXniCenter synchronization (external site)
 
 ## Information for developers
+
+Technical documentation:
+* how to [join the project](Contribute-code) as a developer
+* how to contribute [program translation](Contribute-translation)
+* [how we store settings](How-we-store-settings)
+
+Design and philosophical docs:
+* [thoughts on toolbar design](https://code.google.com/p/sumatrapdf/wiki/ToolbarDesign)
+* [why we don't provide official 64bit builds](https://code.google.com/p/sumatrapdf/wiki/WhyNo64bitBuilds)
