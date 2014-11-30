@@ -74,106 +74,94 @@ All options start with a dash and have (where indicated) arguments that have to 
   
   [*Deprecated*]: This setting is exposed in the Options dialog after the first PDF document with corresponding .synctex or .pdfsync file has been loaded. Alternatively, use the corresponding [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#InverseSearchCmdLine  advanced setting] instead.
 
-  * {{{-fwdsearch-offset <offset> -fwdsearch-width <width> -fwdsearch-color <hexcolor> -fwdsearch-permanent <flag>}}}
+  * `-fwdsearch-offset <offset> -fwdsearch-width <width> -fwdsearch-color <hexcolor> -fwdsearch-permanent <flag>`
   
-  Allows to customize the forward search highlight. Set the offset to a positive number to change the highlight style to a rectangle at the left of the page (instead of rectangles over the whole text). The flag for {{{-fwdsearch-permanent}}} can be 0 (make the highlight fade away, default) or 1.
+  Allows to customize the forward search highlight. Set the offset to a positive number to change the highlight style to a rectangle at the left of the page (instead of rectangles over the whole text). The flag for `-fwdsearch-permanent` can be 0 (make the highlight fade away, default) or 1.
   
   [*Deprecated*]: Use the corresponding [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#ForwardSearch advanced settings] instead.
 
 == Navigation options ==
 
-  * {{{-named-dest <destination-name>}}}
+  * `-named-dest <destination-name>`
   
-  Searches the first indicated file for a destination or a table-of-contents entry matching destination-name and scrolls the document to it. Combine with {{{-reuse-instance}}} if the document is already open.
+  Searches the first indicated file for a destination or a table-of-contents entry matching destination-name and scrolls the document to it. Combine with `-reuse-instance` if the document is already open.
 
-  * {{{-page <pageNo>}}}
+  * `-page <pageNo>`
   
-  Scrolls the first indicated file to the indicated page. Combine with {{{-reuse-instance}}} if the document is already open.
+  Scrolls the first indicated file to the indicated page. Combine with `-reuse-instance` if the document is already open.
 
-  * {{{-view <view-mode>}}}
+  * `-view <view-mode>`
   
   Sets the view mode for the first indicated file. Alternatives are "single page", "continuous single page", "facing", "continuous facing", "book view", "continuous book view". Combine with {{{-reuse-instance}}} if the document is already open.
 
-  * {{{-zoom <zoom-level>}}}
+  * `-zoom <zoom-level>`
   
-  Sets the zoom level for the first indicated file. Alternatives are "fit page", "fit width", "fit content" or any percentage value. Combine with {{{-reuse-instance}}} if the document is already open.
+  Sets the zoom level for the first indicated file. Alternatives are "fit page", "fit width", "fit content" or any percentage value. Combine with `-reuse-instance` if the document is already open.
 
-  * {{{-scroll <x,y>}}}
+  * `-scroll <x,y>`
   
-  Scrolls to the given coordinates for the first indicated file. Combine with {{{-reuse-instance}}} if the document is already open.
+  Scrolls to the given coordinates for the first indicated file. Combine with `-reuse-instance` if the document is already open.
 
 == Developer options ==
 
-  * {{{-console}}}
+  * `-console`
   
   Opens a console window alongside SumatraPDF for accessing (MuPDF) debug output.
 
-  * {{{-stress-test <path> [file-filter] [range] [cycle-count]}}}
+  * `-stress-test <path> [file-filter] [range] [cycle-count]`
   
   Renders all pages of the indicated file/directory for stability and performance testing.
   
   E.g.
-  {{{
+  ```
   -stress-test file1.pdf 25x
   -stress-test file2.pdf 1-3
   -stress-test dir *.pdf;*.xps 15- 3x
-  }}}
+  ```
   renders file1.pdf 25 times, renders pages 1 to 3 of file2.pdf and renders all but the first 14 PDF and XPS files from dir 3 times.
 
-  * {{{-bench <filepath> [page-range]}}}
+  * `-bench <filepath> [page-range]`
   
-  Renders all pages (or just the indicated ones) for the given file and then outputs the required rendering times for performance testing and comparisons. Often used together with {{{-console}}}.
+  Renders all pages (or just the indicated ones) for the given file and then outputs the required rendering times for performance testing and comparisons. Often used together with `-console`.
 
-  * {{{-plugin [url] <hwnd>}}}
+  * `-plugin [url] <hwnd>`
   
   Makes SumatraPDF a child of the given window, so that it can be used as a plugin. Optionally pass in a URL/filepath that should be displayed instead of the actual filename (in case the actual filename is a temporary file).
 
-== Deprecated options ==
+### Deprecated options
 
 The following options just set values in the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html settings file] and may be removed in any future version:
 
-  * {{{-bg-color <hexcolor>}}}
+  * `-bg-color <hexcolor>`
   
   Changes the yellow background color to a different color. See e.g. [http://html-color-codes.info/webfarben_hexcodes/ html-color-codes.info] for a way to generate the hexcode for a color. 
-  E.g.
-  
-  {{{
-  -bg-color #999999
-  }}}
-  changes the color to gray.
+  E.g. `-bg-color #999999` changes the color to gray.
   
   [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#MainWindowBackground MainWindowBackground setting] instead.
 
-  * {{{-esc-to-exit}}}
+  * `-esc-to-exit`
   
   Enables the Escape key to quit SumatraPDF.
   
   [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#EscToExit EscToExit setting] instead.
 
-  * {{{-set-color-range <text-hexcolor> <background-hexcolor>}}}
+  * `-set-color-range <text-hexcolor> <background-hexcolor>`
   
   Uses the given two colors for foreground and background and maps all other colors used in a document in between these two.
   
-  E.g.
-  {{{
-  -set-color-range #dddddd #333333
-  }}}
-  displays soft white text on a dark gray background.
+  E.g. `-set-color-range #dddddd #333333` displays soft white text on a dark gray background.
   
   [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#FixedPageUI_TextColor TextColor and BackgroundColor settings] for FixedPageUI instead.
 
-  * {{{-lang <language-code>}}}
+  * `-lang <language-code>`
   
   Sets the UI language. See [https://code.google.com/p/sumatrapdf/source/browse/trunk/scripts/trans_langs.py /scripts/trans_langs.py] for the list of available language codes.
   
-  E.g.
-  {{{
-  -lang de
-  }}}
+  E.g. `-lang de`
   
   [*Deprecated*]: Use the [http://blog.kowalczyk.info/software/sumatrapdf/settings.html#UiLanguage UiLanguage setting] instead.
 
-  * {{{-manga-mode <mode>}}}
+  * `-manga-mode <mode>`
   
   Enables or disables "Manga mode" for reading (mainly Japanese) comic books from right to left. Mode must be "true" or 1 for enabling and "false" or 0 for disabling this feature.
   
