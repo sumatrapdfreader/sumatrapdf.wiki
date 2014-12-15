@@ -84,7 +84,7 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-named-dest <destination-name>`
   
-  Searches the first indicated file for a destination or a table-of-contents entry matching destination-name and scrolls the document to it. Combine with `-reuse-instance` if the document is already open.
+  Searches the first indicated file for a destination or a table-of-contents entry (or starting with version 3.1 also a page label) matching destination-name and scrolls the document to it. Combine with `-reuse-instance` if the document is already open.
 
   * `-page <pageNo>`
   
@@ -102,7 +102,7 @@ All options start with a dash and have (where indicated) arguments that have to 
   
   Scrolls to the given coordinates for the first indicated file. Combine with `-reuse-instance` if the document is already open.
 
-== Developer options ==
+### Developer options
 
   * `-console`
   
