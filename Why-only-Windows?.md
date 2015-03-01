@@ -4,7 +4,7 @@ This won't happen.
 
 The first reason is that current developers don't know how to write software for those other platforms.
 
-Second reason is that it would essentially mean writing the whole program from scratch for a new platform. 
+Second reason is that it would mean writing the whole program from scratch for a new platform. 
 
 Sumatra is tightly integrated with and optimized for Windows. Making a version for another operating system is not a matter of making a few changes here and there but writing all the UI code from scratch i.e. redoing years of development that went into Sumatra.
 
