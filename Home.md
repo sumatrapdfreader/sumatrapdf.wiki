@@ -17,7 +17,7 @@ Documentation:
 * [DDE commands](https://code.google.com/p/sumatrapdf/wiki/DDEcommands)
 * [how to configure Sumatra for restircted use](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini)
 * [how to uninstall Sumatra](How-to-uninstall-SumatraPDF)
-* [configure Sumatra for writing LaTex](http://tex.stackexchange.com/questions/116981/how-to-configure-texniccenter-2-0-with-sumatra-2013-2014-version), with TeXniCenter synchronization (external site)
+* [configure Sumatra for writing LaTeX](http://tex.stackexchange.com/q/116981), with TeXnicCenter synchronization (external site)
 
 ## Information for developers
 
