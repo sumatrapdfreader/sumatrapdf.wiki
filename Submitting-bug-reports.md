@@ -4,4 +4,6 @@ Did you find a bug in Sumatra? Please create a bug report in our [issue tracker]
 
 Does it involve a specific PDF (or CHM or XPS or ...) file? It's important to provide us with a file that shows the problem by e.g. uploading it to [ge.tt](http://ge.tt).
 
-If the file (or other information) is confidential, you can e-mail it directly to SumatraPDF developers: zeniko@gmail.com (Simon Bünzli) and kkowalczyk@gmail.com (Krzysztof Kowalczyk).
+If you're using the latest release version, please try the [portable prerelease](http://www.sumatrapdfreader.org/prerelease.html) for checking whether the bug has been fixed already for the next version.
+
+If the file (or other information) is confidential, you can e-mail it directly to kkowalczyk@gmail.com (Krzysztof Kowalczyk).
