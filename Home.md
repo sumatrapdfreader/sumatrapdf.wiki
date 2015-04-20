@@ -27,5 +27,5 @@ Technical documentation:
 * [how we store settings](How-we-store-settings)
 
 Design and philosophical docs:
-* [thoughts on toolbar design](https://code.google.com/p/sumatrapdf/wiki/ToolbarDesign)
-* [why we don't provide official 64bit builds](https://code.google.com/p/sumatrapdf/wiki/WhyNo64bitBuilds)
+* [thoughts on toolbar design](Toolbar-design)
+* [why we don't provide official 64bit builds](https://github.com/sumatrapdfreader/sumatrapdf/wiki/Why-no-64-bit-builds%3F)
