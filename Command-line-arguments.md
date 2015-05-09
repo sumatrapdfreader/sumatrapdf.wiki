@@ -44,6 +44,8 @@ All options start with a dash and have (where indicated) arguments that have to 
   
   E.g. `-print-settings "1-3,5,10-8,odd,fit"` prints pages 1, 3, 5, 9 (i.e. the odd pages from the ranges 1-3, 5-5 and 10-8) and scales them so that they fit into the printable area of the paper.
 
+  `print-settings "3x"` prints the document 3 times.
+
   * `-silent`
   
   Used in combination with `-print-to` and `-print-to-default`. Silences any error messages related to command line printing.
