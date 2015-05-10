@@ -94,7 +94,7 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-view <view-mode>`
   
-  Sets the view mode for the first indicated file. Alternatives are "single page", "continuous single page", "facing", "continuous facing", "book view", "continuous book view". Combine with {{{-reuse-instance}}} if the document is already open.
+  Sets the view mode for the first indicated file. Alternatives are "single page", "continuous single page", "facing", "continuous facing", "book view", "continuous book view". Combine with `-reuse-instance` if the document is already open.
 
   * `-zoom <zoom-level>`
   
