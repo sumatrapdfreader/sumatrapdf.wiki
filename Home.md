@@ -13,6 +13,7 @@ Have feedback or questions? Discuss SumatraPDF in [our forums](http://forums.fof
 You can make SumatraPDF work better in your language by [improving translations of the program](contribute translation).
 
 Documentation:
+* [how to submit bug reports](Submitting-bug-reports)
 * [command-line arguments](Command-line-arguments)
 * [DDE commands](https://code.google.com/p/sumatrapdf/wiki/DDEcommands)
 * [how to configure Sumatra for restircted use](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini)
