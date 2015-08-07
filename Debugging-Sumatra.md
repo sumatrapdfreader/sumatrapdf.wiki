@@ -6,7 +6,7 @@ First, vocabulary. `%ProgramFiles%` means the standard directory where Windows i
 
 1) Download WinDBG ("Debugging Tools for Windows") following instructions on [this page](http://msdn.microsoft.com/en-us/windows/hardware/gg463009.aspx). 
 
-2) Download Sumatra symbols. For release versions it's http://kjkpub.s3.amazonaws.com/sumatrapdf/rel/SumatraPDF-$ver.pdb.zip (eg. http://s3.amazonaws.com/kjkpub/sumatrapdf/rel/SumatraPDF-2.2.pdb.zip for 2.2 version).
+2) Download Sumatra symbols. For release versions it's http://kjkpub.s3.amazonaws.com/sumatrapdf/rel/SumatraPDF-$ver.pdb.zip (eg. http://s3.amazonaws.com/kjkpub/sumatrapdf/rel/SumatraPDF-3.0.pdb.zip for 3.0 version).
 
 3) Copy symbols next to Sumatra's .exe. If it's installed version, copy libmupdf.pdb and SumatraPDF-no-MuPDF.pdb in the same directory where SumatraPDF.exe is (most likely `%ProgramFiles%\SumatraPDF`. If it's portable version, copy SumatraPDF.pdb to the same directory where SumatraPDF.exe is (only you know where that is).
 
