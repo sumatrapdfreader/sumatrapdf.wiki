@@ -1,4 +1,4 @@
-*Note*: I'm doing [premake](https://github.com/sumatrapdfreader/sumatrapdf/wiki/Notes-on-premake) instead. Leaving the notes in case I'll try gyp again.
+**Note**: I'm doing [premake](https://github.com/sumatrapdfreader/sumatrapdf/wiki/Notes-on-premake) instead. Leaving the notes in case I'll try gyp again.
 
 We're trying to rewrite nmake-based build system for Sumatra in [gyp](https://github.com/sumatrapdfreader/sumatrapdf/tree/master/gyp). Gyp is a meta-build system that generates project files (Visual Studio, XCode, makefiles) based on gyp description, which is json-like.
 
