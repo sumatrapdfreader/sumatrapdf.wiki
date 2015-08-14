@@ -29,4 +29,4 @@ Technical documentation:
 
 Design and philosophical docs:
 * [thoughts on toolbar design](Toolbar-design)
-* [why we don't provide official 64bit builds](https://github.com/sumatrapdfreader/sumatrapdf/wiki/Why-no-64-bit-builds%3F)
+* [why we don't provide official 64bit builds](Why-no-64-bit-builds%3F)
