@@ -12,6 +12,7 @@ If you need win32 refresher:
 - http://zetcode.com/gui/winapi/
 - http://www.winprog.org/tutorial/
 - http://www.relisoft.com/win32/
+- http://www.catch22.net/tuts
 
 We use C++, but in a very conservative way (the opposite of e.g. boost).
 
