@@ -16,7 +16,7 @@ If you need win32 refresher:
 
 We use C++, but in a very conservative way (the opposite of e.g. boost).
 
-We don't use STL. We have our own data structures for basics like strings, vectors, hash-tables.
+We don't use STL. We have our own data structures for basics like strings (`StrUtil.h`), vectors (`Vec.h`), hash-tables (`Dict.h`) etc.
 
 We don't use exceptions.
 
