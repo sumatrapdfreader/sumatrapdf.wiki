@@ -1,6 +1,6 @@
 So you want to add code to Sumatra but don't know where to start?
 
-First, to set expectation: there is no documentation to guide you and there won't be.
+To set expectation: there is no documentation to guide you and there will never be.
 
 There's code. We like to think that we pick sensible names for functions and that we have a reasonable amount of comments. But Sumatra is a large program, even I don't remember 80% of the code at any given time. You have to figure things out. Use search function in your editor and a debugger to figure things out.
 
