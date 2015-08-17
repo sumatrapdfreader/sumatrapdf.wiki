@@ -1,4 +1,4 @@
-So you want to add code to Sumatra and don't know where to start?
+So you want to add code to Sumatra but don't know where to start?
 
 First, to set expectation: there is no documentation to guide you and there won't be.
 
