@@ -2,11 +2,11 @@ SumatraPDF is an open-source, [collaborative](https://github.com/sumatrapdfreade
 
 ## Getting the sources and compiling
 
-You'll need Visual Studio 2013. A free [Community edition](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx) will work.
+You'll need Visual Studio 2015. A free [Community edition](https://www.visualstudio.com/products/visual-studio-community-vs) will work.
 
-We try to standardize on one, latest publicly available version. Currently we're using 2013 Update 4. Other versions might work but we don't test with them.
+We try to standardize on one, latest publicly available version. Currently we're using 2015. Other versions might work but we don't test with them.
 
-Open `vs/sumatrapdf-vc2013.sln`, compile and run.
+Open `vs2015/SumatraPDF.sln`, compile and run.
 
 ## How to join SumatraPDF project
 
