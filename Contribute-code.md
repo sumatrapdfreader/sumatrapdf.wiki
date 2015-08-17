@@ -18,6 +18,8 @@ We use a standard GitHub model:
 
 Before you start working on a significant addition, it's a good idea to first discuss it in [issue tracker](https://github.com/sumatrapdfreader/sumatrapdf/issues).
 
+Read [notes for developers new to Sumatra code](Some-notes-for-developers-new-to-Sumatra).
+
 ## Questions?
 
 You can use [issue tracker](https://github.com/sumatrapdfreader/sumatrapdf/issues) for development related topics or [forums](http://forums.fofou.org/sumatrapdf) for general topics.
