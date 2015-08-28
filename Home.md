@@ -26,6 +26,7 @@ Technical documentation:
 * how to [join the project](Contribute-code) as a developer
 * how to contribute [program translation](Contribute-translation)
 * [how we store settings](How-we-store-settings)
+* [using DrMemory](Using-DrMemory)
 
 Design and philosophical docs:
 * [thoughts on toolbar design](Toolbar-design)
