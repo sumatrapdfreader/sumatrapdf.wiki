@@ -7,3 +7,5 @@ I ran it as:
 * `..\drmemory\bin\drmemory.exe -logdir drmemlogs -suppress=drmem-sup.txt -- .\rel\SumatraPDF.exe ..\f1.pdf`
 
 There are what appear to be false positives. I add suppressions to `drmem-sup.txt` as I find them.
+
+DrMemory visibly slows down the program and also crashes sometimes (e.g. it crashed for me with XPS files).
