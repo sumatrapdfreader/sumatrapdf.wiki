@@ -1,13 +1,14 @@
 SumatraPDF reader supports the following document types:
 * PDF (.pdf)
-* DjVu (.djv, .djvu)
-* CBR, CBZ - comic book files
 * eBook formats:
   * unencrypted EPUB (.epub)
   * MOBI (.mobi)
   * Fiction Wise (.fb2, .fb2z, .zfb2)
   * .pdb
   * .tcr
+* CBR, CBZ - comic book files
+* DjVu (.djv, .djvu)
+* Microsoft Compiled HTML Html (.chm)
 * XPS (.xps)
 * images (.tga, .gif, .jpg, .j2k, .png, .webp)
 
