@@ -6,7 +6,7 @@ SumatraPDF reader supports the following document types:
   * Fiction Wise (.fb2, .fb2z, .zfb2)
   * .pdb
   * .tcr
-* CBR, CBZ - comic book files
+* comic book files: .cbz, .cbr
 * DjVu (.djv, .djvu)
 * Microsoft Compiled HTML Html (.chm)
 * XPS (.xps)
