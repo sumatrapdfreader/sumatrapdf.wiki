@@ -11,4 +11,4 @@ SumatraPDF reader supports the following document types:
 * XPS (.xps)
 * images (.tga, .gif, .jpg, .j2k, .png, .webp)
 
-If [Ghostscript](http://www.ghostscript.com/) is installed, we support PostScript (.ps) files.
+If [Ghostscript](http://www.ghostscript.com/) is installed, we support PostScript (.ps, .eps) files.
