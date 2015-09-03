@@ -1,5 +1,5 @@
 Steps when doing a new release:
-* create a release branch with a specific name. For version 3.1, branch name is `rel3.1working`
+* create a release branch with a name `rel${ver}working` e.g. for version 3.1 branch name is `rel3.1working`
 * [stress test](Stress-testing) both 64bit and 32bit versions
 * test other stuff
 * build and upload a release `go run tools\build\main.go -release -upload`
@@ -7,7 +7,7 @@ Steps when doing a new release:
 * test crash-testing works (`SumatraPDF.exe -crash-on-open`, check crash report has been submitted)
 * update website for the new version
 * create a tag `release3.1`. TODO: automate this with a script
-* upload sources. TODO: automate this by porting `scripts\upload_sources.py` as `tools\upload_sources.go`
+* upload sources to s3. TODO: automate this by porting `scripts\upload_sources.py` as `tools\upload_sources.go`
 * make an announcement on the forum
 * write a blog post, tweet
 * after a week or so trigger auto-update check
