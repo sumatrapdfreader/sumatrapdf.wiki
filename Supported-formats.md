@@ -6,10 +6,10 @@ SumatraPDF reader supports the following document types:
   * Fiction Wise (.fb2, .fb2z, .zfb2)
   * .pdb
   * .tcr
-* comic book files: .cbz, .cbr
+* comic book files: .cbz, .cbr, .cbt, .cb7z
 * DjVu (.djv, .djvu)
 * Microsoft Compiled HTML Html (.chm)
 * XPS (.xps)
-* images (.tga, .gif, .jpg, .j2k, .png, .webp)
+* images (.tga, .gif, .jpg, .j2k, .png, .webp, .tiff)
 
 If [Ghostscript](http://www.ghostscript.com/) is installed, we support PostScript (.ps, .eps) files.
