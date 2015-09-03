@@ -28,7 +28,7 @@ Technical documentation:
 * how to contribute [program translation](Contribute-translation)
 * [how we store settings](How-we-store-settings)
 * [using DrMemory](Using-DrMemory)
+* [our build system](Notes-on-premake)
 
 Design and philosophical docs:
 * [thoughts on toolbar design](Toolbar-design)
-* [why we don't provide official 64bit builds](Why-no-64-bit-builds%3F)
