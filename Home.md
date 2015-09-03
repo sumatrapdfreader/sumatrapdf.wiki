@@ -29,6 +29,7 @@ Technical documentation:
 * [how we store settings](How-we-store-settings)
 * [using DrMemory](Using-DrMemory)
 * [our build system](Premake5-build-system)
+* [running a stress test](Stress-testing)
 
 Design and philosophical docs:
 * [thoughts on toolbar design](Toolbar-design)
