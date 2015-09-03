@@ -1,0 +1,8 @@
+Stress testing is used to ensure Sumatra doesn't crash. Stress testing on my collection of documents is part of [release process](Release-process).
+
+A simple stress test: run `SumatraPDF.exe` with `-stress-test ${dir}` cmd-line argument. It'll scan a given directory and render every known document type.
+
+Stress test can be customized with the following cmd-line options:
+* `-stress-test foo.pdf 8x` : render only `foo.pdf`, do it 8 times
+* `-stress-test z:\` : render all documents in `z:\` directory
+* `-stress-test y:\testdocs *.pdf;*.xps 2x` : render only .pdf and .xps document in `y:\testdocs` directory, render each document twice
