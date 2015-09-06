@@ -18,3 +18,17 @@ Testing crash reporting:
 * run with `-crash-on-open` flag
 * open a document
 * verify crash report was submitted
+
+Testing PdfPreview.dll:
+* preferably starting with a clean machine, install Sumatra
+* in explorer, navigate to a folder that has PDF files
+* switch view to thumbnails
+* in time a preview should show up
+
+Currently we only ship PDF preview
+
+Testing PdfFilter.dll:
+* put a PDF file with fairly unique text in Documents folder
+* allow time for it to be scanned
+* search for that unique text from task bar, choose "My Stuff" on Windows 10
+* that document should be found
