@@ -3,6 +3,7 @@ Steps when doing a new release:
 * [stress test](Stress-testing) both 64bit and 32bit versions
 * test other stuff
 * build and upload a release `go run tools\build\main.go -release -upload`
+* test crash reporting works
 * verify have been uploaded by downloading, installing, testing
 * test crash-testing works (`SumatraPDF.exe -crash-on-open`, check crash report has been submitted)
 * update website for the new version
@@ -11,3 +12,9 @@ Steps when doing a new release:
 * make an announcement on the forum
 * write a blog post, tweet
 * after a week or so trigger auto-update check
+
+Testing crash reporting:
+* download the binary (both 32bit and 64bit)
+* run with `-crash-on-open` flag
+* open a document
+* verify crash report was submitted
