@@ -9,3 +9,7 @@ It generated `CoverageReport-${date}` directory with HTML report. I think it was
 They recommend running on debug code.
 
 At the end it reports generating reports for system dlls, but also says can't get symbols, so it doesn't actually generate anything.
+
+Another option would be to use `--export_type=binary` option which generates `SumatraPDF.cov` file and write html generator myself. I assume the format of `.cov` file is simple.
+
+I've opened a bug for OpenCppCoverage to investigate: https://opencppcoverage.codeplex.com/workitem/7
