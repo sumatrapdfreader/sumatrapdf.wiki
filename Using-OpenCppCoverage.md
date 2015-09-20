@@ -1,6 +1,6 @@
 I tried [OpenCppCoverage](https://opencppcoverage.codeplex.com/) 0.9.3 on SumatraPDF.
 
-I installed 64-bit version from the installer. I ran `OpenCppCoverage.exe --sources sumatra -- .\dbg64\SumatraPDF.exe`, opened a file, closed the program.
+I installed 64-bit version from the installer on Win 10. I ran `OpenCppCoverage.exe --sources sumatra -- .\dbg64\SumatraPDF.exe`, opened a file, closed the program.
 
 `--sources` limits reporting to only files whose paths match a given pattern. Using `sumatra` for pattern matches all our source files, assuming the sources were checked out to `sumatrapdf` directory (because `sumatra` matches `sumatrapdf` in file path) and skips the sources for C/C++ libraries.
 
