@@ -1,6 +1,6 @@
 Stress testing is used to ensure Sumatra doesn't crash. Stress testing on my collection of documents is part of [release process](Release-process).
 
-A simple stress test: run `SumatraPDF.exe -rand -stress-test ${dir}` It'll scan a given directory, randomize order of files and render every known document type.
+A simple stress test: run `SumatraPDF.exe -console -rand -stress-test ${dir}` It'll scan a given directory, randomize order of files and render every known document type.
 
 Stress test can be customized with the following cmd-line options:
 * `-stress-test foo.pdf 8x` : render only `foo.pdf`, do it 8 times
