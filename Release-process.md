@@ -1,8 +1,10 @@
+## Release criteria
+
+We don't want to make releases too often as updating is a bit annoying. We make a new release if there are significant user-visible changes since the last release.
+
 ## How to make a new release
 
-Substitute `3.1` for an actual version.
-
-Steps when doing a new release:
+Substitute `3.1` for an actual version. Steps when doing a new release:
 
 * create a release branch `rel3.1working`. Only small bug fixes go here and it's meant as a stabilization branch
 * [stress test](Stress-testing) both 64bit and 32bit versions
