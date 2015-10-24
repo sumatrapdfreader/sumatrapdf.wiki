@@ -1,4 +1,4 @@
-Our build system uses Premake5 (http://premake.github.io/download.html#v5). I've used alpha5 build.
+Our build system uses Premake5 (http://premake.github.io/download.html#v5). I've used alpha6 build.
 
 Premake generates Visual Studio solution in directory `vs2015` from `premake5.lua` file. We checkin generated solution files for convenience.
 
