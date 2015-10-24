@@ -1,15 +1,24 @@
+## How to make a new release
+
+Substitute `3.1` for an actual version.
+
 Steps when doing a new release:
-* create a release branch with a name `rel${ver}working` e.g. for version 3.1 branch name is `rel3.1working`
+
+* create a release branch `rel3.1working`. Only small bug fixes go here and it's meant as a stabilization branch
 * [stress test](Stress-testing) both 64bit and 32bit versions
 * test other stuff
-* build and upload a release `go run tools\build\main.go -release -upload`
+* build and upload a release `.\scripts\build-release.bat`
 * verify have been uploaded by downloading, installing, testing
-* test crash-testing works (`SumatraPDF.exe -crash-on-open`, check crash report has been submitted)
+* test crash-testing works (`SumatraPDF.exe -crash-on-open`, open a file, check crash report has been submitted)
 * update website for the new version
-* create a tag `release3.1`. TODO: automate this with a script
-* upload sources to s3. TODO: automate this by porting `scripts\upload_sources.py` as `tools\upload_sources.go`
+ * bump version in `sumatra.js`
+ * update `news.html`
+ * make sure `settings3.1.html` exists, `settings.html` is the same as `settings3.1.html`
+ * deploy the website
+* create a release `rel3.1` from `rel3.1working` using GitHub UI. This also creates a corresponding tag and source code .zip and .tar.gz archives
 * make an announcement on the forum
-* write a blog post, tweet
+* tweet that announcement
+* write a blog post
 * after a week or so trigger auto-update check
 
 Testing crash reporting:
