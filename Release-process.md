@@ -15,7 +15,7 @@ Substitute `3.1` for an actual version. Steps when doing a new release:
 * update website for the new version
  * bump version in `sumatra.js`
  * update `news.html`
- * make sure `settings3.1.html` exists, `settings.html` is the same as `settings3.1.html`
+ * make sure `settings3.1.html` and `langs3.1.html` exists, `settings.html` is the same as `settings3.1.html`
  * deploy the website
 * create a release `rel3.1` from `rel3.1working` using GitHub UI. This also creates a corresponding tag and source code .zip and .tar.gz archives
 * make an announcement on the forum
