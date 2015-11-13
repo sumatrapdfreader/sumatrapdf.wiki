@@ -40,7 +40,7 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-print-settings <settings-list>`
   
-  Used in combination with `-print-to` and `-print-to-default`. Allows to tweak some of the printing related settings without using the Print dialog. The settings-list is a comma separated list of page ranges and advanced options such as "even" or "odd"; "noscale", "shrink" and "fit"; and "compat" (for printing as image).
+  Used in combination with `-print-to` and `-print-to-default`. Allows to tweak some of the printing related settings without using the Print dialog. The settings-list is a comma separated list of page ranges and advanced options such as "even" or "odd"; "noscale", "shrink" and "fit"; and "compat" (for printing as image); "duplex", "duplexshort", "duplexlong" and "simplex".
   
   E.g. `-print-settings "1-3,5,10-8,odd,fit"` prints pages 1, 3, 5, 9 (i.e. the odd pages from the ranges 1-3, 5-5 and 10-8) and scales them so that they fit into the printable area of the paper.
 
