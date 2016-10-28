@@ -9,9 +9,9 @@ Source code for SumatraPDF version 2.5 and later are available as [7-Zip](http:/
   * [SumatraPDF 2.5.1 source code](https://kjkpub.s3.amazonaws.com/sumatrapdf/rel/SumatraPDF-2.5.1-src.7z)
   * [SumatraPDF 2.5 source code](https://kjkpub.s3.amazonaws.com/sumatrapdf/rel/SumatraPDF-2.5-src.7z)
 
-## Release versions 1.1 to 2.4
+## All release versions
 
-Source code for SumatraPDF version 1.1 through 2.4 are available from [here](https://code.google.com/p/sumatrapdf/downloads/list) as ZIP archives.
+Source code for SumatraPDF version 1.5 and later are available from [here](https://github.com/sumatrapdfreader/sumatrapdf/releases) as ZIP/tar.gz archives.
 
 ## Prerelease versions
 
