@@ -16,7 +16,7 @@ Documentation:
 * [how to submit bug reports](Submitting-bug-reports)
 * [command-line arguments](Command-line-arguments)
 * [supported document formats](Supported-formats)
-* [DDE commands](https://code.google.com/p/sumatrapdf/wiki/DDEcommands)
+* [DDE commands](DDE-commands)
 * [how to configure Sumatra for restircted use](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini)
 * [how to uninstall Sumatra](How-to-uninstall-SumatraPDF)
 * [configure Sumatra for writing LaTeX](http://tex.stackexchange.com/q/116981), with TeXnicCenter synchronization (external site)
