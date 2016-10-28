@@ -12,7 +12,7 @@ All options start with a dash and have (where indicated) arguments that have to 
 
   * `-restrict`
   
-  Locks SumatraPDF down so that it doesn't allow access to any drives, the registry or the internet. See  [/docs/sumatrapdfrestrict.ini](http://code.google.com/p/sumatrapdf/source/browse/trunk/docs/sumatrapdfrestrict.ini) for a more subtle alternative.
+  Locks SumatraPDF down so that it doesn't allow access to any drives, the registry or the internet. See  [/docs/sumatrapdfrestrict.ini](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini) for a more subtle alternative.
 
   * `-presentation`
   
@@ -157,7 +157,7 @@ The following options just set values in the [settings file](http://blog.kowalcz
 
   * `-lang <language-code>`
   
-  Sets the UI language. See [/scripts/trans_langs.py] (https://code.google.com/p/sumatrapdf/source/browse/trunk/scripts/trans_langs.py) for the list of available language codes.
+  Sets the UI language. See [/scripts/trans_langs.py] (https://github.com/sumatrapdfreader/sumatrapdf/blob/master/scripts/trans_langs.py) for the list of available language codes.
   
   E.g. `-lang de`
   
