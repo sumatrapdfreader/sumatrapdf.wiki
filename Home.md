@@ -17,7 +17,7 @@ Documentation:
 * [command-line arguments](Command-line-arguments)
 * [supported document formats](Supported-formats)
 * [DDE commands](DDE-commands)
-* [how to configure Sumatra for restircted use](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini)
+* [how to configure Sumatra for restricted use](https://github.com/sumatrapdfreader/sumatrapdf/blob/master/docs/sumatrapdfrestrict.ini)
 * [how to uninstall Sumatra](How-to-uninstall-SumatraPDF)
 * [configure Sumatra for writing LaTeX](http://tex.stackexchange.com/q/116981), with TeXnicCenter synchronization (external site)
 
