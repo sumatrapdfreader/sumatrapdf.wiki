@@ -8,7 +8,7 @@ Or use frequently updated [pre-release builds](http://blog.kowalczyk.info/softwa
 
 Found a bug? Want to request a feature? Use [issue tracker](https://github.com/sumatrapdfreader/sumatrapdf/issues).
 
-Have feedback or questions? Discuss SumatraPDF in [our forums](http://forums.fofou.org/sumatrapdf/).
+Have feedback or questions? Discuss SumatraPDF in [our forums](https://muut.com/sumatrapdf/).
 
 You can make SumatraPDF work better in your language by [improving translations of the program](contribute translation).
 
