@@ -13,7 +13,7 @@ Have feedback or questions? Discuss SumatraPDF in [our forums](https://muut.com/
 You can make SumatraPDF work better in your language by [improving translations of the program](contribute translation).
 
 Documentation:
-* [how to submit bug reports](Submitting-bug-reports)
+* [how to submit bug reports](https://www.notion.so/How-to-submit-bug-reports-c992bbe9c7b14c0eac5b7493228d4ce4)
 * [command-line arguments](Command-line-arguments)
 * [supported document formats](Supported-formats)
 * [DDE commands](DDE-commands)
