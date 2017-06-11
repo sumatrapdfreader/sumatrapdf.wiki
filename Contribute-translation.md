@@ -1,1 +1,1 @@
-this page [has moved](https://www.notion.so/How-to-contribute-translation-da023536e9774982b09937c8ed8cf6c1)
+this page has moved to https://www.sumatrapdfreader.org/docs/How-to-contribute-translation-da023536e9774982b09937c8ed8cf6c1.html
