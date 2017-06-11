@@ -1,1 +1,1 @@
-This page [has moved](https://www.notion.so/Uninstalling-SumatraPDF-97a8146ebdbf4a11854917e1a5668546)
+This page has moved to https://www.sumatrapdfreader.org/docs/Uninstalling-SumatraPDF-97a8146ebdbf4a11854917e1a5668546.html
