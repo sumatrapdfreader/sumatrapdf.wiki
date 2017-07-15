@@ -10,7 +10,7 @@ Found a bug? Want to request a feature? Use [issue tracker](https://github.com/s
 
 Have feedback or questions? Discuss SumatraPDF in [our forums](https://forum.sumatrapdfreader.org/).
 
-You can make SumatraPDF work better in your language by [improving translations of the program](contribute translation).
+You can make SumatraPDF work better in your language by [improving translations of the program](https://www.sumatrapdfreader.org/docs/How-to-contribute-translation-da023536e9774982b09937c8ed8cf6c1.html).
 
 Documentation:
 * [how to submit bug reports](https://www.sumatrapdfreader.org/docs/How-to-submit-bug-reports-c992bbe9c7b14c0eac5b7493228d4ce4.html)
