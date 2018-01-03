@@ -7,3 +7,5 @@ Chrome will completely remove support for NPAPI plugins (and Sumatra's plugin is
 For those reasons we stopped including the plugin since version 3.0.
 
 That being said, we won't be deleting/disabling it, so if you really want it, you can install 2.5.2 from the [Previous versions page](http://www.sumatrapdfreader.org/download-prev.html) and then upgrade, which will preserve the plugin.
+
+return to [[Home]]
