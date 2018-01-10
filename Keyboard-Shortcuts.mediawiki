@@ -43,3 +43,5 @@ There is a table of these shortcuts posted here: https://sterbalssundrystudies.m
 There is a good list of Windows Keyboard Shortcuts here: [https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts]
 
 return to [[Home]]
+
+__NOTOC__
