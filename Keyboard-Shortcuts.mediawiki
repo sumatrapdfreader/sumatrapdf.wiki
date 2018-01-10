@@ -38,7 +38,7 @@ Here is the list of Keyboard Shortcuts for SumatraPDF:
 *Ctrl+3 - Fit Content
 *Ctrl+Y + Custom Zoom...
 
-There is a table of these shortcuts posted here: https://sterbalssundrystudies.miraheze.org/wiki/Keyboard_shortcuts_in_SumatraPDF
+There is a table of these shortcuts posted here: https://www.sumatrapdfreader.org/manual.html
 
 There is a good list of Windows Keyboard Shortcuts here: [https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts]
 
