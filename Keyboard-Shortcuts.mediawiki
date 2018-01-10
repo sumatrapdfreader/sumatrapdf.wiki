@@ -1,0 +1,43 @@
+Here is the list of Keyboard Shortcuts for SumatraPDF:
+
+====File menu====
+*Ctrl+o - Open
+*Ctrl+w - Close
+*Ctrl+s - Save As
+*F2 - Rename
+*Ctrl+p - Print
+*Ctrl+d - Properties
+*Ctrl+q - Quit
+
+====View menu====
+*Ctrl+6 - Single Page
+*Ctrl+7 - Facing
+*Ctrl+8 - Book View
+*Ctrl+Shift+- - Rotate Left
+*Ctrl+Shirt++ - Rotate Right
+*F5 - Presentation
+*F11 - Fullscreen
+*F12 - Bookmarks
+*Ctrl+A - Select All
+*Ctrl+C - Copy Selection
+
+====Go To menu====
+*Right Arrow - Next Page
+*Left Arrow - Previous Page
+*Home - First Page
+*End - Last Page
+*Ctrl+G - Page...
+*Alt+Left Arrow - Back
+*Alt+Right Arrow - Forward
+*Ctrl+F - Find...
+
+====Zoom menu====
+*Ctrl+0 - Fit Page
+*Ctrl+1 - Actual Size
+*Ctrl+2 - Fit Width
+*Ctrl+3 - Fit Content
+*Ctrl+Y + Custom Zoom...
+
+There is a good list of Windows Keyboard Shortcuts here: [https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts]
+
+return to [[Home]]
