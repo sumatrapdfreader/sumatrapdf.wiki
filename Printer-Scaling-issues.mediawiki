@@ -1,0 +1,7 @@
+There is a discussion here:
+
+*https://github.com/sumatrapdfreader/sumatrapdf/issues/972#issuecomment-364816196
+
+regarding printer scaling issues.
+
+return [[Home]]
