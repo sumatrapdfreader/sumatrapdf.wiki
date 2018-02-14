@@ -6,7 +6,7 @@ This page has moved to https://www.sumatrapdfreader.org/docs/Command-line-argume
 "Similar to acrobat these are called “named” destinations,
 
 you will find that option along with others under the heading "Navigation options"
-on the folowing page https://www.sumatrapdfreader.org/docs/Command-line-arguments.html2
+on the folowing page https://www.sumatrapdfreader.org/docs/Command-line-arguments.html
 so for your example it would be
 
 “SumatraPdf.exe” -named-dest “My Bookmark” “test.pdf”
