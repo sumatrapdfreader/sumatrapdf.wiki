@@ -42,6 +42,24 @@ There is a table of these shortcuts posted here: https://www.sumatrapdfreader.or
 
 There is a good list of Windows Keyboard Shortcuts here: [https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts]
 
+====Navigation====
+*j/k, Up/Down	 scroll up/down by line
+*space	 scroll by screen
+*<Shift> + space	 scroll back by screen
+*n/p	 next/previous page
+*Page Down/Page Up	 next/previous page
+*<Ctrl> + Down/<Ctrl> + Up	 next/previous page
+*<Alt> + Left	 go back
+*<Alt> + Right	 go forward
+*<Ctrl> + G, g	 go to page
+*Home	 go to first page
+*End	 go to last page
+*b	 flip a page in book mode
+*<Ctrl> + <Shift> + Right	 open next document in the directory
+*<Ctrl> + <Shift> + Left	 open previous document in the directory 
+
+
+
 return to [[Home]]
 
 __NOTOC__
