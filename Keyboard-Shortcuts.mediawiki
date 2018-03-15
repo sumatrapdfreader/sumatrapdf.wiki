@@ -46,19 +46,19 @@ There is a good list of Windows Keyboard Shortcuts here: [https://support.micros
 *j/k - scroll up/down by line
 *Up/Down - scroll up/down by line
 *space - scroll by screen
-*<Shift> + space - scroll back by screen
+*<nowiki><Shift></nowiki> + space - scroll back by screen
 *n/p - next/previous page
 *Page Down/Page Up - next/previous page
-*<Ctrl> + Down/<Ctrl> + Up - next/previous page
-*<Alt> + Left - go back
-*<Alt> + Right - go forward
-*<Ctrl> + G - go to page
+*<nowiki><Ctrl></nowiki> + Down/<nowiki><Ctrl></nowiki> + Up - next/previous page
+*<nowiki><Alt></nowiki> + Left - go back
+*<nowiki><Alt></nowiki> + Right - go forward
+*<nowiki><Ctrl></nowiki> + G - go to page
 *g - go to page
 *Home - go to first page
 *End - go to last page
 *b - flip a page in book mode
-*<Ctrl> + <Shift> + Right - open next document in the directory
-*<Ctrl> + <Shift> + Left - open previous document in the directory 
+*<nowiki><Ctrl></nowiki> + <nowiki><Shift></nowiki> + Right - open next document in the directory
+*<nowiki><Ctrl></nowiki> + <nowiki><Shift></nowiki> + Left - open previous document in the directory 
 
 ====Actions====
 *<nowiki><Ctrl></nowiki> + O - open a new document
@@ -70,25 +70,25 @@ There is a good list of Windows Keyboard Shortcuts here: [https://support.micros
 *<nowiki><Ctrl></nowiki> + F - find text 
 */ - find text
 *F3 - find next/previous
-*<Shift> + F3 - find next/previous
+*<nowiki><Shift></nowiki> + F3 - find next/previous
 *<nowiki><Ctrl></nowiki> + Q - quit program 
 *q - quit program
 *<nowiki><Ctrl></nowiki> + Left Mouse - select text or image
 
-====Viewing state
+====Viewing state====
 *+, - - zoom in/out
 *<nowiki><Ctrl></nowiki> + scroll wheel - zoom in/out
 *z - toggle zoom between Fit Page, Fit Width, Fit Content
 *c - toggle between continous/non-continous mode
 *<nowiki><Ctrl></nowiki> <Shift> - - rotate left
 */ on numeric keypad - rotate left
-*<Ctrl> <Shift> + - rotate right
+*<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> + - rotate right
 *<nowiki>*</nowiki> on numeric keypad - rotate left
 *F12	 show/hide bookmarks (table of contents)
 *F6	 switch focus between bookmarks window and main window
 *<nowiki><Ctrl></nowiki> + L or F11	 enter presentation mode (minimal full screen mode)
-*<Ctrl> <Shift> + L	 enter full screen mode
-*<Shift> + F11	 enter full screen mode
+*<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> + L	 enter full screen mode
+*<nowiki><Shift></nowiki> + F11	 enter full screen mode
 *ESC	 exit full screen or presentation mode
 *.	 in presentation mode, change background to black
 *w	 in presentation mode, change background to white
