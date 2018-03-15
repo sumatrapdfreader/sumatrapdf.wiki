@@ -69,8 +69,8 @@ There is a good list of Windows Keyboard Shortcuts here: [https://support.micros
 *r - reload
 *<nowiki><Ctrl></nowiki> + F - find text 
 */ - find text
-*F3 - find next/previous
-*<nowiki><Shift></nowiki> + F3 - find next/previous
+*F3 - find next
+*<nowiki><Shift></nowiki> + F3 - find previous
 *<nowiki><Ctrl></nowiki> + Q - quit program 
 *q - quit program
 *<nowiki><Ctrl></nowiki> + Left Mouse - select text or image
@@ -80,15 +80,16 @@ There is a good list of Windows Keyboard Shortcuts here: [https://support.micros
 *<nowiki><Ctrl></nowiki> + scroll wheel - zoom in/out
 *z - toggle zoom between Fit Page, Fit Width, Fit Content
 *c - toggle between continous/non-continous mode
-*<nowiki><Ctrl></nowiki> <Shift> - - rotate left
+*<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> - - rotate left
 */ on numeric keypad - rotate left
 *<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> + - rotate right
 *<nowiki>*</nowiki> on numeric keypad - rotate left
-*F12	 show/hide bookmarks (table of contents)
-*F6	 switch focus between bookmarks window and main window
-*<nowiki><Ctrl></nowiki> + L or F11	 enter presentation mode (minimal full screen mode)
-*<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> + L	 enter full screen mode
-*<nowiki><Shift></nowiki> + F11	 enter full screen mode
+*F12 - show/hide bookmarks (table of contents)
+*F6 - switch focus between bookmarks window and main window
+*<nowiki><Ctrl></nowiki> + L - enter presentation mode (minimal full screen mode)
+*F11 - toggle presentation mode (minimal full screen mode)
+*<nowiki><Shift></nowiki> + F11	 enter full screen mode (black border)
+*<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> + L - toggle full screen mode (grey border) 
 *ESC	 exit full screen or presentation mode
 *.	 in presentation mode, change background to black
 *w	 in presentation mode, change background to white
