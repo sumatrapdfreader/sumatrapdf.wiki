@@ -61,32 +61,32 @@ There is a good list of Windows Keyboard Shortcuts here: [https://support.micros
 *<Ctrl> + <Shift> + Left - open previous document in the directory 
 
 ====Actions====
-*<Ctrl> + O - open a new document
-*<Ctrl> + W - close current document
-*<Ctrl> + F4 - also close current document
-*<Ctrl> + S - save as
-*<Ctrl> + P - print
+*<nowiki><Ctrl></nowiki> + O - open a new document
+*<nowiki><Ctrl></nowiki> + W - close current document
+*<nowiki><Ctrl></nowiki> + F4 - also close current document
+*<nowiki><Ctrl></nowiki> + S - save as
+*<nowiki><Ctrl></nowiki> + P - print
 *r - reload
-*<Ctrl> + F - find text 
+*<nowiki><Ctrl></nowiki> + F - find text 
 */ - find text
 *F3 - find next/previous
 *<Shift> + F3 - find next/previous
-*<Ctrl> + Q - quit program 
+*<nowiki><Ctrl></nowiki> + Q - quit program 
 *q - quit program
-*<Ctrl> + Left Mouse - select text or image
+*<nowiki><Ctrl></nowiki> + Left Mouse - select text or image
 
 ====Viewing state
 *+, - - zoom in/out
-*<Ctrl> + scroll wheel - zoom in/out
+*<nowiki><Ctrl></nowiki> + scroll wheel - zoom in/out
 *z - toggle zoom between Fit Page, Fit Width, Fit Content
 *c - toggle between continous/non-continous mode
-*<Ctrl> <Shift> - - rotate left
+*<nowiki><Ctrl></nowiki> <Shift> - - rotate left
 */ on numeric keypad - rotate left
 *<Ctrl> <Shift> + - rotate right
 *<nowiki>*</nowiki> on numeric keypad - rotate left
 *F12	 show/hide bookmarks (table of contents)
 *F6	 switch focus between bookmarks window and main window
-*<Ctrl> + L or F11	 enter presentation mode (minimal full screen mode)
+*<nowiki><Ctrl></nowiki> + L or F11	 enter presentation mode (minimal full screen mode)
 *<Ctrl> <Shift> + L	 enter full screen mode
 *<Shift> + F11	 enter full screen mode
 *ESC	 exit full screen or presentation mode
