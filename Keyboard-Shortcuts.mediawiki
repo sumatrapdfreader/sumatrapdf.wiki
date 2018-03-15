@@ -43,22 +43,59 @@ There is a table of these shortcuts posted here: https://www.sumatrapdfreader.or
 There is a good list of Windows Keyboard Shortcuts here: [https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts https://support.microsoft.com/en-us/help/12445/windows-keyboard-shortcuts]
 
 ====Navigation====
-*j/k, Up/Down	 scroll up/down by line
-*space	 scroll by screen
-*<Shift> + space	 scroll back by screen
-*n/p	 next/previous page
-*Page Down/Page Up	 next/previous page
-*<Ctrl> + Down/<Ctrl> + Up	 next/previous page
-*<Alt> + Left	 go back
-*<Alt> + Right	 go forward
-*<Ctrl> + G, g	 go to page
-*Home	 go to first page
-*End	 go to last page
-*b	 flip a page in book mode
-*<Ctrl> + <Shift> + Right	 open next document in the directory
-*<Ctrl> + <Shift> + Left	 open previous document in the directory 
+*j/k - scroll up/down by line
+*Up/Down - scroll up/down by line
+*space - scroll by screen
+*<Shift> + space - scroll back by screen
+*n/p - next/previous page
+*Page Down/Page Up - next/previous page
+*<Ctrl> + Down/<Ctrl> + Up - next/previous page
+*<Alt> + Left - go back
+*<Alt> + Right - go forward
+*<Ctrl> + G - go to page
+*g - go to page
+*Home - go to first page
+*End - go to last page
+*b - flip a page in book mode
+*<Ctrl> + <Shift> + Right - open next document in the directory
+*<Ctrl> + <Shift> + Left - open previous document in the directory 
 
+====Actions====
+*<Ctrl> + O - open a new document
+*<Ctrl> + W - close current document
+*<Ctrl> + F4 - also close current document
+*<Ctrl> + S - save as
+*<Ctrl> + P - print
+*r - reload
+*<Ctrl> + F - find text 
+*/ - find text
+*F3 - find next/previous
+*<Shift> + F3 - find next/previous
+*<Ctrl> + Q - quit program 
+*q - quit program
+*<Ctrl> + Left Mouse - select text or image
 
+====Viewing state
+*+, - - zoom in/out
+*<Ctrl> + scroll wheel - zoom in/out
+*z - toggle zoom between Fit Page, Fit Width, Fit Content
+*c - toggle between continous/non-continous mode
+*<Ctrl> <Shift> - - rotate left
+*/ on numeric keypad - rotate left
+*<Ctrl> <Shift> + - rotate right
+*<nowiki>*</nowiki> on numeric keypad - rotate left
+*F12	 show/hide bookmarks (table of contents)
+*F6	 switch focus between bookmarks window and main window
+*<Ctrl> + L or F11	 enter presentation mode (minimal full screen mode)
+*<Ctrl> <Shift> + L	 enter full screen mode
+*<Shift> + F11	 enter full screen mode
+*ESC	 exit full screen or presentation mode
+*.	 in presentation mode, change background to black
+*w	 in presentation mode, change background to white
+*i	 show page information in full screen/presentation mode
+*m	 show cursor position in document coordinates
+*F8	 show/hide toolbar
+*F9	 show/hide menu
 
 return to [[Home]]
 
