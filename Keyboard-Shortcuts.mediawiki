@@ -90,13 +90,20 @@ There is a good list of Windows Keyboard Shortcuts here: [https://support.micros
 *F11 - toggle presentation mode (minimal full screen mode)
 *<nowiki><Shift></nowiki> + F11	 enter full screen mode (black border)
 *<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> + L - toggle full screen mode (grey border) 
-*ESC	 exit full screen or presentation mode
-*.	 in presentation mode, change background to black
-*w	 in presentation mode, change background to white
-*i	 show page information in full screen/presentation mode
-*m	 show cursor position in document coordinates
-*F8	 show/hide toolbar
-*F9	 show/hide menu
+*ESC - exit full screen or presentation mode
+*. - in presentation mode, change background to black
+*w - in presentation mode, change background to white
+*i - show page information in full screen/presentation mode
+*m - show cursor position in document coordinates
+*F8 - show/hide toolbar
+*F9 - show/hide menu
+
+====Tabs====
+*<nowiki><Ctrl></nowiki> + Tab - go to next tab
+*<nowiki><Ctrl></nowiki> <nowiki><Shift></nowiki> + Tab - go to previous tab
+*<nowiki><Alt></nowiki> + 1 - go to tab 1. Use 2, 3 etc. up to 8 to go to n-th tab
+*<nowiki><Alt></nowiki> + 9 - go to last tab
+
 
 return to [[Home]]
 
