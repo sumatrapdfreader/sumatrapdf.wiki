@@ -1,1 +1,0 @@
-This page has moved to https://www.sumatrapdfreader.org/docs/Supported-document-formats-0b6aad81599446829531ee215f11f2ea.html
