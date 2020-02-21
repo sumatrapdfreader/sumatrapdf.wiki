@@ -1,1 +1,0 @@
-this page has moved to https://www.sumatrapdfreader.org/docs/How-to-contribute-translation.html
