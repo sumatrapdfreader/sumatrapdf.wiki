@@ -1,1 +1,0 @@
-This page has moved to https://www.sumatrapdfreader.org/docs/Using-DrMemory-4e331bd44d044a8a9879410d476f2b20.html
