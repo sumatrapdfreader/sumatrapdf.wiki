@@ -1,1 +1,0 @@
-This page has moved to https://www.sumatrapdfreader.org/docs/Stress-testing-50bd81ace10546549e165e7eabb865ec.html
