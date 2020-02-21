@@ -1,1 +1,0 @@
-To request a feature, please use our [issue tracker](https://github.com/sumatrapdfreader/sumatrapdf/issues)
