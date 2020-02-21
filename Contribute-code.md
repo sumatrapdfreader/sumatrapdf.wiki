@@ -1,1 +1,1 @@
-This page has moved to https://www.sumatrapdfreader.org/docs/Join-the-project-as-a-developer-be6ef085e89f49038c2b671c0743b690.html
+This page has moved to https://www.sumatrapdfreader.org/docs/Join-the-project-as-a-developer.html
