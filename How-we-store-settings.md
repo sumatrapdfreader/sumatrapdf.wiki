@@ -1,1 +1,0 @@
-This page has moved to https://www.sumatrapdfreader.org/docs/How-we-store-settings-478e6d9511ae4d24b4792da4e8809c1f.html
