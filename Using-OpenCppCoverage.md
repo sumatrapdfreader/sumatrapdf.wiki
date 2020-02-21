@@ -1,1 +1,0 @@
-this page has moved to https://www.sumatrapdfreader.org/docs/Using-OpenCppCoverage-764b25da299d405f88016ccb26b785d1.html
