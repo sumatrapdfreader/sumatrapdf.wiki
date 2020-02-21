@@ -1,1 +1,0 @@
-This page has moved to https://www.sumatrapdfreader.org/docs/Our-build-system-3114db56b1a54b9bb026da6b92d36a80.html
