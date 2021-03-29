@@ -1,1 +1,1 @@
-sumatrapdf.exe -invert-colors
+.
